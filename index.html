@@ -2,15 +2,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Dreamspace | Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jimrey M. Cabuyao's personal portfolio.">
+    <title>My Dreamspace | Portfolio</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 
@@ -18,207 +20,242 @@
 <div class="background-shape shape-two"></div>
 <div class="background-shape shape-three"></div>
 
+<!-- NAVIGATION -->
 <header class="navbar">
-  <a href="#home" class="logo">dream<span>space.</span></a>
+    <a href="#home" class="logo">dream<span>space.</span></a>
 
-  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
-    ☰
-  </button>
+    <button class="menu-toggle" id="menuToggle"
+            aria-label="Open navigation" aria-expanded="false">
+        ☰
+    </button>
 
-  <nav id="navMenu">
-    <a href="#home" class="nav-link active">Home</a>
-    <a href="#about" class="nav-link">About</a>
-    <a href="#skills" class="nav-link">Skills</a>
-    <a href="#projects" class="nav-link">Projects</a>
-    <a href="#achievements" class="nav-link">Achievements</a>
-    <a href="#contact" class="nav-contact">Let's Talk ↗</a>
-  </nav>
+    <nav id="navMenu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#contact" class="nav-contact">Let's Talk ↗</a>
+    </nav>
 </header>
 
 <main>
 
-  <!-- HERO -->
-  <section class="hero section" id="home">
-    <div class="hero-content reveal">
-      <div class="availability">
-        <span class="status-dot"></span>
-        Welcome to my creative space
-      </div>
+    <!-- HERO -->
+    <section class="hero section" id="home">
 
-      <p class="eyebrow">HELLO, I'M</p>
+        <div class="hero-content reveal">
+            <div class="availability">
+                <span class="status-dot"></span>
+                Welcome to my creative space
+            </div>
 
-      <h1>Jimrey M. Cabuyao<span class="period">.</span></h1>
+            <p class="eyebrow">HELLO, I'M</p>
 
-      <h2>
-        A passionate student
-        <span class="gradient-text">creative thinker</span>
-      </h2>
+            <h1>Jimrey M. Cabuyao<span class="period">.</span></h1>
 
-      <p class="hero-description">
-        aspiring professional who believes
-        in continuous learning, innovation,
-        and personal growth. I am always ready
-        to explore new ideas, develop my skills,
-        face challenges, and turn opportunities
-        into achievements.
-      </p>
+            <h2>
+                A passionate student
+                <span class="gradient-text">creative thinker</span>
+            </h2>
 
-      <div class="hero-buttons">
-        <a href="#projects" class="primary-button">Explore My Work ↗</a>
-        <a href="#about" class="secondary-button">Get to Know Me</a>
-      </div>
+            <p class="hero-description">
+                An aspiring professional who believes in continuous learning,
+                innovation, and personal growth. I am always ready to explore
+                new ideas, develop my skills, face challenges, and turn
+                opportunities into achievements.
+            </p>
 
-      <div class="hero-details">
-        <div>
-          <strong>01</strong>
-          <span>Creative thinking</span>
+            <div class="hero-buttons">
+                <a href="#projects" class="primary-button">Explore My Work ↗</a>
+                <a href="#about" class="secondary-button">Get to Know Me</a>
+            </div>
+
+            <div class="hero-details">
+                <div>
+                    <strong>01</strong>
+                    <span>Creative thinking</span>
+                </div>
+                <div>
+                    <strong>02</strong>
+                    <span>Continuous learning</span>
+                </div>
+                <div>
+                    <strong>03</strong>
+                    <span>Making ideas real</span>
+                </div>
+            </div>
         </div>
-        <div>
-          <strong>02</strong>
-          <span>Continuous learning</span>
+
+        <!-- PROFILE PHOTO -->
+        <div class="hero-art">
+            <div class="art-glow"></div>
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+
+            <div class="profile-frame">
+                <div class="picture">
+                    <img src="./myphoto.jpg" alt="Jimrey M. Cabuyao profile picture">
+                </div>
+            </div>
+
+            <div class="floating-tag tag-top">
+                ✦ Creative soul
+            </div>
+
+            <div class="floating-tag tag-bottom">
+                <span>✿</span> Always growing
+            </div>
+
+            <div class="decorative-star star-one">✳</div>
+            <div class="decorative-star star-two">✦</div>
         </div>
-        <div>
-          <strong>03</strong>
-          <span>Making ideas real</span>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+
+        <div class="section-heading reveal">
+            <span class="section-number">01 / ABOUT ME</span>
+            <h2>A little about <span>who I am.</span></h2>
+            <p>Every great journey starts with curiosity.</p>
         </div>
-      </div>
-    </div>
 
-    <div class="profile-frame">
-      <div class="picture">
-        <img src="./images/myphoto.jpg" alt="My Profile Picture">
-      </div>
+        <div class="about-grid">
 
-    </div>
-      <div class="floating-tag tag-top">
-        ✦ Creative soul
-      </div>
+            <div class="about-card about-main reveal">
+                <span class="card-icon">✿</span>
+                <h3>My story</h3>
 
-      <div class="floating-tag tag-bottom">
-        <span>✿</span> Always growing
-      </div>
+                <p>
+                    My name is Jimrey M. Cabuyao. I am a student who believes
+                    that life is a continuous journey of learning and discovery.
+                    Throughout my experiences, I have learned to face challenges,
+                    gain new knowledge, and improve myself. I want to become
+                    successful in life through hard work, determination, and
+                    dedication. My journey is still beginning, and I am excited
+                    about the opportunities and experiences ahead of me.
+                </p>
 
-      <div class="decorative-star star-one">✳</div>
-      <div class="decorative-star star-two">✦</div>
-    </div>
+                <p>
+                    My goal is to improve my skills, challenge myself, and create
+                    work that reflects my creativity and personality.
+                </p>
+            </div>
 
-  </section>
+            <div class="about-card about-small reveal">
+                <span class="card-icon">☁</span>
+                <h3>My interests</h3>
 
-  <!-- ABOUT -->
-  <section class="section about-section" id="about">
-    <div class="section-heading reveal">
-      <span class="section-number">01 / ABOUT ME</span>
-      <h2>A little about <span>who I am.</span></h2>
-      <p>Every great journey starts with curiosity.</p>
-    </div>
+                <p>
+                    I am interested in learning new things, exploring technology,
+                    and developing my creativity. I also enjoy playing sports,
+                    especially basketball, and spending time with friends.
+                    I like discovering new ideas, improving my abilities, and
+                    participating in activities that help me grow as a student
+                    and as a person.
+                </p>
+            </div>
 
-    <div class="about-grid">
-      <div class="about-card about-main reveal">
-        <span class="card-icon">✿</span>
-        <h3>My story</h3>
-        <p>
-          My name is Jimrey M. Cabuyao. I am a student
-          who believes that life is a continuous journey
-          of learning and discovery. Throughout my experiences,
-          I have learned to face challenges, gain new knowledge,
-          and improve myself. I want to become successful in life
-          through hard work, determination, and dedication.
-          My journey is still beginning, and I am excited about
-          the opportunities and experiences ahead of me.
-        </p>
+            <div class="about-card about-small peach-card reveal">
+                <span class="card-icon">♡</span>
+                <h3>My Goal</h3>
 
-        <p>
-          My goal is to improve my skills, challenge myself,
-          and create work that reflects my creativity and personality.
-        </p>
-      </div>
+                <p>
+                    My goal is to finish my studies, develop my skills, and
+                    become a successful professional in the future. I want
+                    to make my family proud and achieve my dreams through
+                    patience, discipline, and hard work. I also want to
+                    continue learning new things, improve my confidence,
+                    and become a responsible person who can contribute
+                    positively to society.
+                </p>
+            </div>
 
-      <div class="about-card about-small reveal">
-        <span class="card-icon">☁</span>
-        <h3>My interests</h3>
-        <p>I am interested in learning new things,
-          exploring technology, and developing my creativity.
-          I also enjoy playing sports, especially basketball,
-          and spending time with friends. I like discovering new ideas,
-          improving my abilities, and participating in activities that help
-          me grow as a student and as a person.
-        </p>
+        </div>
+    </section>
 
-      </div>
+    <!-- SKILLS -->
+    <section class="section" id="skills">
 
-      <div class="about-card about-small peach-card reveal">
-        <span class="card-icon">♡</span>
-        <h3>My Goal</h3>
-        <p>My goal is to finish my studies, develop my skills,
-          and become a successful professional in the future.
-          I want to make my family proud and achieve my dreams
-          through patience, discipline, and hard work. I also want
-          to continue learning new things, improve my confidence,
-          and become a responsible person who can contribute positively to society.
-        </p>
+        <div class="section-heading reveal">
+            <span class="section-number">02 / MY SKILLS</span>
+            <h2>Things I'm <span>good at.</span></h2>
+            <p>Skills I've learned and continue to develop.</p>
+        </div>
 
-      </div>
-    </div>
-  </section>
+        <div class="skills-grid" id="skillsList"></div>
 
-  <!-- SKILLS -->
-  <section class="section" id="skills">
-    <div class="section-heading reveal">
-      <span class="section-number">02 / MY SKILLS</span>
-      <h2>Things I'm <span>good at.</span></h2>
-      <p>Skills I've learned and continue to develop.</p>
-    </div>
+    </section>
 
-    <div class="skills-grid" id="skillsList"></div>
-  </section>
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
 
-  <!-- ACHIEVEMENTS -->
-  <section class="section" id="achievements">
-    <div class="section-heading reveal">
-      <span class="section-number">04 / ACHIEVEMENTS</span>
-      <h2>Milestones and <span>memories.</span></h2>
-      <p>Every achievement is a reminder of how far I've come.</p>
-    </div>
+        <div class="section-heading reveal">
+            <span class="section-number">03 / MY PROJECTS</span>
+            <h2>Things I've <span>created.</span></h2>
+            <p>Some projects and ideas that showcase my creativity.</p>
+        </div>
 
-    <div class="achievement-list" id="achievementList"></div>
-  </section>
+        <div class="projects-grid" id="projectsList"></div>
 
-  <!-- CONTACT -->
-  <section class="section contact-section" id="contact">
-    <div class="contact-card reveal">
-      <div class="contact-decoration">✳</div>
+    </section>
 
-      <span class="section-number">05 / GET IN TOUCH</span>
+    <!-- ACHIEVEMENTS -->
+    <section class="section" id="achievements">
 
-      <h2>Have an idea?<br>
-        <span>Let's create something.</span>
-      </h2>
+        <div class="section-heading reveal">
+            <span class="section-number">04 / ACHIEVEMENTS</span>
+            <h2>Milestones and <span>memories.</span></h2>
+            <p>Every achievement is a reminder of how far I've come.</p>
+        </div>
 
-      <p>
-        I'm always open to new opportunities, collaborations,
-        and meaningful conversations.
-      </p>
+        <div class="achievement-list" id="achievementList"></div>
 
-      <a href="cabuyaojimrey976@gmail.com" class="primary-button">
-        Send Me an Email ↗
-      </a>
+    </section>
 
-      <div class="social-links">
-        <a href="https://www.facebook.com/" target="_blank">Facebook ↗</a>
-        <a href="https://www.instagram.com/" target="_blank">Instagram ↗</a>
-        <a href="https://www.linkedin.com/" target="_blank">LinkedIn ↗</a>
-      </div>
-    </div>
-  </section>
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+
+        <div class="contact-card reveal">
+            <div class="contact-decoration">✳</div>
+
+            <span class="section-number">05 / GET IN TOUCH</span>
+
+            <h2>
+                Have an idea?<br>
+                <span>Let's create something.</span>
+            </h2>
+
+            <p>
+                I'm always open to new opportunities, collaborations,
+                and meaningful conversations.
+            </p>
+
+            <a href="mailto:cabuyaojimrey976@gmail.com" class="primary-button">
+                Send Me an Email ↗
+            </a>
+
+            <div class="social-links">
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            </div>
+        </div>
+
+    </section>
 
 </main>
 
+<!-- FOOTER -->
 <footer>
-  <a href="#home" class="logo">dream<span>space.</span></a>
-  <p>Made with creativity and a little bit of magic ✦</p>
-  <p>© <span id="year"></span> Your Name</p>
+    <a href="#home" class="logo">dream<span>space.</span></a>
+    <p>Made with creativity and a little bit of magic ✦</p>
+    <p>© <span id="year"></span> Jimrey M. Cabuyao</p>
 </footer>
 
+<!-- BACK TO TOP -->
 <button id="backToTop" aria-label="Back to top">↑</button>
 
 </body>
